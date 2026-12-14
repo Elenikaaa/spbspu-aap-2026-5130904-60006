@@ -14,7 +14,7 @@ namespace repina {
 
   bool parseInt(const char* s, int& result)
   {
-    result = 0;
+    result = 0; 
     if (s[0] == '1' && s[1] == '\0') {
       result = repina::modeStatic;
       return true;
