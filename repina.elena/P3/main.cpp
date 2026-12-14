@@ -180,7 +180,6 @@ int main(int argc, char** argv)
     }
     output << "\n";
     output << repina::findMaxDiagonalSum(data, rowCount, colCount) << "\n";
-
     delete[] data;
     delete[] res;
   }
