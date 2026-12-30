@@ -31,4 +31,7 @@ namespace repina {
         rect.width *= k;
         rect.height *= k;
     }
+    Rectangle* Rectangle::clone() const {
+        return new Rectangle(*this);
+    }
 }

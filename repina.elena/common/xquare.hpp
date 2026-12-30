@@ -14,6 +14,7 @@ namespace repina {
         void move(point_t end) override;
         void move(double dx, double dy) override;
         void scale(double k) override;
+        Xquare* clone() const override;
     };
 }
 #endif

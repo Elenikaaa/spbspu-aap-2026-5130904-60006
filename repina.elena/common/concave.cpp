@@ -113,5 +113,8 @@ namespace repina {
             arr[i].y = cordCentre.y + (arr[i].y - cordCentre.y) * k;
         }
     }
+    Concave* Concave::clone() const {
+        return new Concave(*this);
+    }
 
 }

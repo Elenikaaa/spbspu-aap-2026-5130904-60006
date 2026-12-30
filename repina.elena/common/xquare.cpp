@@ -34,4 +34,7 @@ namespace repina {
         }
         lenth *= k;
     }
+    Xquare* Xquare::clone() const {
+        return new Xquare(*this);
+    }
 }
