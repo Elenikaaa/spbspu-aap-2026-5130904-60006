@@ -1,21 +1,25 @@
 #ifndef CONCAVE_HPP
 #define CONCAVE_HPP
-#include "shape.hpp"
+
 #include <cstddef>
+#include "shape.hpp"
 
 namespace repina {
-    class Concave : public Shape {
-    private:
-        point_t arr[4];
-        std::size_t centerIndex;
-    public:
-        Concave(point_t cord1, point_t cord2, point_t cord3, point_t cord4);
-        double getArea() const override;
-        rectangle_t getFrameRect() const override;
-        void move(point_t end) override;
-        void move(double dx, double dy) override;
-        void scale(double k) override;
-        Concave* clone() const override;
-    };
+  class Concave: public Shape {
+  public:
+    Concave(point_t cord1, point_t cord2, point_t cord3, point_t cord4);
+    double getArea() const override;
+    rectangle_t getFrameRect() const override;
+    void move(point_t end) override;
+    void move(double dx, double dy) override;
+    void scale(double k) override;
+    Concave* clone() const override;
+
+  private:
+    static constexpr std::size_t vertex_count = 4;
+    point_t arr_[vertex_count];
+    std::size_t center_index_ = 0;
+  };
 }
+
 #endif
